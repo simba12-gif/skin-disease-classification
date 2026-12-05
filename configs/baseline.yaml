@@ -1,0 +1,19 @@
+# Supplied notebook reconstruction, not a verified copy of the deleted original.
+data_dir: data/SkinDisease/SkinDisease
+checkpoint_path: checkpoints/best_hybrid_msca_efficientnet.pth
+results_dir: results/baseline
+seed: 42
+device: auto
+num_classes: 22
+image_size: 224
+batch_size: 32
+num_workers: 2
+validation_fraction: 0.15
+pretrained: true
+frozen_backbone: true
+epochs: 25
+early_stopping_patience: 7
+learning_rate: 0.001
+weight_decay: 0.0001
+scheduler_factor: 0.5
+scheduler_patience: 3
