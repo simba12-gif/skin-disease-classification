@@ -1,5 +1,5 @@
 # Supplied notebook reconstruction, not a verified copy of the deleted original.
-data_dir: data/SkinDisease/SkinDisease
+data_dir: /kaggle/input/datasets/pacificrm/skindiseasedataset/SkinDisease/SkinDisease
 checkpoint_path: checkpoints/best_hybrid_msca_efficientnet.pth
 results_dir: results/baseline
 seed: 42
